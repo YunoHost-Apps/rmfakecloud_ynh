@@ -6,7 +6,7 @@ id = "rmfakecloud"
 name = "rmfakecloud"
 description.en = "Host your own cloud for the remarkable"
 
-version = "0.0.33~ynh1"
+version = "0.0.34~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -42,14 +42,14 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.33/rmfakecloud-x64"
-    amd64.sha256 = "578f32078305cbcb4a766134ae269709c5e7ea2938559e73ba2a5d07d61d1102"
+    amd64.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.34/rmfakecloud-x64"
+    amd64.sha256 = "e32879291d9e50bd9017a8396c617c02dadf5c9fc9fea4b3c9a5a76ba3f5a865"
     
-    arm64.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.33/rmfakecloud-arm64"
-    arm64.sha256 = "542e07b0d2297ba1205656a9e22ac1ac76206d557cffdda25d34e4c298e7c783"
+    arm64.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.34/rmfakecloud-arm64"
+    arm64.sha256 = "403afd7c6b9f32bf81f2535a0246531d70aca0f7b9e3baa35e4876c10f330a7b"
 
-    armhf.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.33/rmfakecloud-armv7"
-    armhf.sha256 = "fa160fc5870edbeba9965fc673ff3e6cf28036bb0cd8fcf26df8d553b36e2684"
+    armhf.url = "https://github.com/ddvk/rmfakecloud/releases/download/v0.0.34/rmfakecloud-armv7"
+    armhf.sha256 = "3ba4a64adf7d55c55f8c0231e3728e5ed04c85285535edc723516cdc4da5eeed"
     
     in_subdir = false
     rename = "rmfakecloud"
